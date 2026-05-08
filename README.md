@@ -47,6 +47,19 @@ Contributions are welcome! To contribute, please follow these steps:
 
 Please adhere to the existing code style and include tests for new features or bug fixes where possible.
 
+## Contributing
+
+Contributions are welcome! To contribute, please follow these steps:
+
+1. Fork the repository.
+2. Create a new branch for your feature or bugfix.
+3. Make your changes.
+4. Ensure any install or build dependencies are removed before the end of the layer when doing a build.
+5. Run tests if applicable.
+6. Submit a pull request with a clear description of your changes.
+
+Please adhere to the existing code style and include tests for new features or bug fixes where possible.
+
 ## Usage
 
 ```bash
